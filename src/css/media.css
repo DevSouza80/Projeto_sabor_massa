@@ -3,6 +3,209 @@ main.banner-desk {
     height:100vh;
     
 }
+
+}
+
+@media screen and (max-width:1181px) {
+
+.doorbell-neck h2 {
+    font-size:1.5rem;
+    max-width:500px;
+}
+
+.watering-mop p {
+    font-size:0.8rem;
+    max-width:500px;
+}
+
+
+}
+
+@media screen and (max-width:1158px) {
+
+
+.map-glup iframe {
+    width:350px;
+}
+
+.sau-cepan h2 {
+    font-size:1.5rem; 
+    max-width:400px;
+    margin:10px auto;
+    margin-bottom:0.8rem;
+}
+
+.Spatula-op p {
+    font-size:0.8rem;
+    margin:10px auto;
+    text-align: center;
+    max-width:400px;
+    line-height:25px;
+}
+
+
+}
+
+@media screen and (max-width:1265px) {
+
+.hunter-grop h2  {
+    font-size:0.8rem;
+}
+
+.text-park p {
+    font-size:0.7rem;
+}
+
+}
+
+@media screen and (max-width:1115px) {
+
+.right-imagem img {
+    width:450px;
+}
+
+}
+
+
+@media screen and (max-width:1089px) {
+
+.ring-imagem img {
+    width:310px;
+    height:310px;
+}
+
+}
+
+
+@media screen and (max-width:1049px) {
+
+
+.Star-field h2 {
+    font-size:1.4rem;
+    max-width:500px;
+}
+
+.Sun-crest p {
+    font-size:0.8rem;
+    max-width:500px;
+}
+
+.piper-violet h2 {
+    font-size:1.4rem;
+    max-width:500px;
+  
+}
+
+.Ken-nedy p{
+    font-size:0.8rem;
+    max-width:500px;
+}
+
+}
+
+@media screen and (max-width:1046px) {
+
+section.session-third .flex-compart {
+    flex-wrap: wrap;
+}
+
+}
+
+@media screen and (max-width:1035px) {
+
+.title-fit h2 {
+    font-size: 1rem;
+}
+
+
+.frame-text p {
+    font-size:0.8rem;
+    max-width:270px;
+}
+
+
+.title-lunch h2 {
+    font-size: 1rem;
+    
+}
+
+.button-lunch button.btn-loou {
+    padding:16px 20px;
+    border:none;
+    font-size:0.8rem;
+   
+}
+
+.block-different p {
+    margin-top:1.3rem;
+    font-size:0.7rem;
+}
+
+.title-buy h2 {
+    font-size: 1rem;
+
+}
+
+}
+
+@media screen and (max-width:1021px) {
+.title-blend h2 {
+    font-size: 0.8rem;
+}
+
+
+.title-blend p {
+    font-size:0.7rem;
+}
+}
+
+@media screen and (max-width:998px) {
+
+.Garrett-ball {
+    width:850px;
+    height:320px;
+    padding:40px;
+    margin:60px auto;
+}
+}
+
+
+@media screen and (max-width:940px) {
+
+.map-glup iframe {
+    width:270px;
+}
+
+.title-ther  p {
+    font-size:0.7rem;
+}
+
+}
+
+@media screen and (max-width:928px) {
+
+.doorbell-neck h2 {
+    font-size:1.5rem;
+    max-width:450px;
+}
+
+.watering-mop p {
+    font-size:0.8rem;
+    max-width:450px;
+}
+
+}
+
+@media screen and (max-width:927px) {
+
+section.session-primary .flex-compart {
+    flex-wrap: wrap;
+}
+
+.blend-fill:nth-child(4) {
+    margin-top:1.5rem;
+}
+
 }
 
 @media screen and (max-width:907px) {
@@ -19,3 +222,421 @@ nav.menu-mobile {
 }
 
 }
+
+@media screen and (max-width:898px) {
+
+.Garrett-ball {
+    width:740px;
+    height:320px;
+    padding:40px;
+    margin:60px auto;
+}
+
+.Simon-colin h2 {
+    font-size:1.2rem;
+    max-width:430px;
+}
+
+.grace-ball p {
+    font-size:0.8rem;
+    max-width:360px;
+}
+
+.teapot-mug h2 {
+    text-align: right;
+    font-size:2.4rem;
+
+}
+
+}
+
+@media screen and (max-width:886px) {
+
+section.session-secundary .flex-compart {
+    flex-direction: column;
+}
+
+.Black-thorn {
+    justify-content: center;
+}
+
+
+.Star-field h2 {
+    font-size:1.3rem;
+    max-width:500px;
+    text-align: center;
+    margin:10px auto;
+}
+
+.Sun-crest p {
+    font-size:0.9rem;
+    max-width:360px;
+    text-align: center;
+}
+
+.piper-violet h2 {
+    font-size:1.3rem;
+    max-width:360px;
+  
+}
+
+.Ken-nedy p{
+    font-size:0.8rem;
+    max-width:390px;
+}
+
+.Thorn-field {
+  justify-content: center;
+}
+
+.button-Ravencrest  {
+    text-align: center;
+}
+
+section.session-bucket .flex-compart {
+  flex-direction: column;
+}
+
+.scarf-broom {
+   justify-content:center;
+}
+
+.doorbell-neck h2 {
+    font-size:1.3rem;
+    margin:10px auto;
+    text-align: center;
+    max-width: 420px;
+}
+
+.watering-mop p {
+    font-size:0.8rem;
+    text-align: center;
+    max-width:400px;
+    margin:10px auto;
+}
+
+.hanger-button {
+    text-align: center;
+}
+
+.door-mart {
+    margin-left:2rem;
+}
+
+
+}
+
+@media screen and (max-width:865px) {
+
+section.session-contact .flex-compart {
+   flex-direction: column;
+}
+
+.Screw-driver {
+    margin:10px auto;
+}
+
+.map-glup {
+    text-align: center;
+}
+
+.map-glup iframe {
+    width:500px;
+}
+
+.fire-cutter {
+    margin-bottom:1rem;
+}
+
+
+.fire-cutter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+}
+
+@media screen and (max-width:826px){
+footer.footer-page {
+    padding:17px 2%;
+}
+
+.footer-page .flex-compart {
+    flex-direction: column;
+}
+
+.logo-footer {
+    justify-content: center;
+}
+
+.frame-text p {
+    font-size:0.8rem;
+    margin: 10px auto;
+    text-align:center;
+    max-width:340px;
+}
+
+.title-fit {
+    text-align: center;
+}
+
+.menu-fit {
+    text-align: center;
+}
+
+.Lunch-box {
+    margin-top:1.5rem;
+    text-align: center;
+}
+
+.buy-dinch {
+    margin-top:1.5rem;
+    text-align: center;
+}
+
+
+}
+
+@media screen and (max-width:794px) {
+
+.Garrett-ball {
+    width:650px;
+    height:320px;
+    padding:40px;
+    margin:60px auto;
+}
+
+
+.button-lantem {
+text-align: right;
+}
+
+.button-lantem .btn-comb {
+    padding:16px 20px;
+    font-size:0.7rem;
+   
+}
+
+.spoon-kettler p {
+    font-size:0.6rem;
+}
+
+}
+
+@media screen and (max-width:695px) {
+
+.Garrett-ball {
+    width:450px;
+    height:490px;
+    
+}
+
+.Garrett-ball .bracelet-dog {
+  flex-direction: column;
+}
+
+.Trevor-all {
+    justify-content: center;
+}
+
+.Simon-colin h2 {
+    font-size:1.2rem;
+    max-width:320px;
+    text-align: center;
+    margin:10px auto;
+  
+}
+
+.grace-ball p {
+    font-size:0.8rem;
+    max-width:370px;
+    text-align: center;
+    margin:10px auto;
+}
+
+.compass-check {
+    margin-left: 3rem;
+}
+
+.tele-bicy {
+
+ margin-top:1rem;
+}
+
+.tele-bicy h3 {
+    text-align:center;
+    font-weight:500;
+}
+
+
+.button-lantem {
+text-align: right;
+}
+
+.button-lantem .btn-comb {
+    padding:16px 20px;
+    font-size:0.7rem;
+   
+}
+
+.spoon-kettler p {
+    font-size:0.6rem;
+}
+
+}
+
+@media screen and (max-width:568px) {
+
+main.banner-desk {
+    background-position:right, top;
+ 
+}
+
+.left-information {
+    text-align: center;
+    padding:196px 2%;
+}
+
+.sub-banner {
+    justify-content: center;
+}
+
+.img-loc img {
+    width:18px;
+    height:18px;
+}
+
+.line-single h3 {
+     font-size: 0.9rem;
+}
+
+.title-banner h1 {
+    font-size:2.4rem;
+    max-width:380px;
+    margin:10px auto;
+}
+
+.text-banner p {
+    font-size:0.7rem;
+    max-width:400px;
+    margin:10px auto;
+} 
+
+.prime-buttons {
+  justify-content: center;
+  margin-top:2rem;
+
+}
+
+}
+
+
+@media screen and (max-width:554px) {
+
+.Paper-clip {
+    flex-direction: column;
+}
+
+.zipper-lock {
+    flex-direction: column;
+}
+
+.input-name input[type=text] {
+    width:430px;
+    padding:16px 30px;
+  
+}
+
+.input-email input[type=text] {
+    width: 430px;
+    padding:16px 30px;
+    
+}
+
+
+.input-phone input[type=text] {
+    width: 430px;
+    padding:16px 30px;
+    
+} 
+
+.camp-select select {
+    width:430px;
+    padding:16px 5px;
+    
+}
+
+textarea {
+    width:430px;
+    
+}
+
+.map-glup iframe {
+    width:350px;
+}
+
+.Star-field h2 {
+    max-width:410px;
+}
+
+.Sun-crest p {
+    font-size:0.8rem;
+    max-width:400px;
+}
+
+.Thorn-field {
+  justify-content: center;
+}
+
+.button-Ravencrest  {
+    text-align: center;
+}
+
+
+}
+
+
+@media screen and (max-width:537px) {
+
+section.session-primary .flex-compart {
+    flex-direction: column;
+}
+
+.blend-fill {
+ margin-bottom:1.2rem;
+}
+
+.blend-fill:nth-child(4) {
+    margin-top:0;
+}
+
+.blend-fill:nth-child(2) {
+    margin-right:2rem;
+}
+
+
+.blend-fill:nth-child(3) {
+    margin-right:3.5rem;
+}
+
+.blend-fill:nth-child(4) {
+   margin-right:2rem;
+}
+
+.title-blend p {
+    font-size:0.7rem;
+}
+
+.templ-gap {
+    display:none;
+} 
+
+.term-full p {
+    font-size:0.7rem;
+}
+
+}
+

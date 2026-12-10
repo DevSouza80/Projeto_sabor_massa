@@ -174,7 +174,7 @@ main.banner-desk {
 }
 
 .left-information {
-    padding:210px 2%;
+    padding:160px 2%;
 }
 
 .sub-banner {
@@ -945,6 +945,11 @@ footer.footer-page {
     background-color:var(--color-sixteen);
 }
 
+.footer-page .flex-compart {
+    margin-top: 2rem;
+    justify-content: space-between;
+}
+
 .logo-footer {
     display:flex;
     gap:1rem;
@@ -976,16 +981,14 @@ footer.footer-page {
 
 
 .frame-text p {
-    color:var(--color-four);
+    color:var( --color-seventeen);
     font-size:0.9rem;
     font-family:var(--font-inter);
     max-width:350px;
     line-height:24px;
 }
 
-.footer-page .flex-compart {
-    justify-content: space-between;
-}
+
 
 .title-fit h2 {
     color:var(--color-four);
@@ -1000,7 +1003,7 @@ footer.footer-page {
 }
 
 .menu-fit li a {
-    color:var(  --color-fourteen);
+    color:var(  --color-seventeen);
     text-decoration:none;
     font-size:0.9rem;
     font-family:var(--font-inter);
@@ -1018,7 +1021,7 @@ footer.footer-page {
 }
 
 .Pepper-Mill p {
-    color:var(  --color-fourteen);
+    color:var(  --color-seventeen);
     text-decoration:none;
     font-size:0.9rem;
     font-family:var(--font-inter);
@@ -1026,7 +1029,7 @@ footer.footer-page {
 }
 
 .Soap-Dispenser p {
-    color:var(  --color-fourteen);
+    color:var(  --color-seventeen);
     text-decoration:none;
     font-size:0.9rem;
     font-family:var(--font-inter);
@@ -1066,7 +1069,7 @@ footer.footer-page {
 }
 
 .block-different p {
-    color:var(--color-fourteen);
+    color:var( --color-seventeen);
     margin-top:1.3rem;
     font-size:0.8rem;
     font-family:var(--font-inter);
@@ -1090,4 +1093,57 @@ footer.footer-page {
     color:var(--color-fourteen);
     font-size:0.8rem;
     font-family:var(--font-inter);
+}
+
+.whatsapp-float {
+    position: fixed;
+    width: 70px;
+    height: 70px;
+    bottom: 25px;
+    right: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9;
+    cursor: pointer;
+    animation: pulse 1.6s infinite;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+
+.whatsapp-icon {
+    width: 59px;
+    height: 59px;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.16); }
+    100% { transform: scale(1); }
+}
+
+
+.whatsapp-tooltip {
+    position: absolute;
+    right: 80px;
+    background:var( --color-nine);
+    color:var(--color-four);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family:var(--font-inter);
+    opacity: 0;
+    white-space: nowrap;
+    pointer-events: none;
+    transform: translateY(0);
+    transition: 0.3s ease;
+}
+
+.whatsapp-float:hover .whatsapp-tooltip {
+    opacity: 1;
+    transform: translateY(-5px);
 }

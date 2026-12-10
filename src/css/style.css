@@ -916,7 +916,7 @@ button.btn-ice:hover {
 
 .title-ther h2  {
 color:var( --color-sixteen);
-font-size:1.1rem;
+font-size:1rem;
 font-family:var(--font-montserrat);
 margin-bottom:0.3rem;
 }
@@ -941,6 +941,153 @@ margin-bottom:0.3rem;
    
 footer.footer-page {
     width: 100%;
-    padding:50px 2%;
+    padding:80px 2%;
     background-color:var(--color-sixteen);
+}
+
+.logo-footer {
+    display:flex;
+    gap:1rem;
+    margin-bottom:0.8rem;
+}
+
+.icon-footer img {
+    width:28px;
+    height:28px;
+}
+
+
+.Needle-thim h2 {
+    color:var(--color-four);
+    font-size:1.4rem;
+    font-family:var( --font-montserrat);
+    margin-bottom:0.3rem;
+}
+
+.Needle-thim span {
+    color:var(--color-eighteen);
+}
+
+.Needle-thim p {
+    color:var(--color-four);
+    font-size:0.5rem;
+    font-family:var(--font-inter);
+}
+
+
+.frame-text p {
+    color:var(--color-four);
+    font-size:0.9rem;
+    font-family:var(--font-inter);
+    max-width:350px;
+    line-height:24px;
+}
+
+.footer-page .flex-compart {
+    justify-content: space-between;
+}
+
+.title-fit h2 {
+    color:var(--color-four);
+    font-size: 1.3rem;
+    font-family:var(--font-montserrat);
+    margin-bottom:0.7rem;
+}
+
+.menu-fit li {
+    list-style-type:none;
+    margin-bottom:0.4rem;
+}
+
+.menu-fit li a {
+    color:var(  --color-fourteen);
+    text-decoration:none;
+    font-size:0.9rem;
+    font-family:var(--font-inter);
+}
+
+.menu-fit li a:hover {
+    color:var(--color-two);
+}
+
+.title-lunch h2 {
+    color:var(--color-four);
+    font-size: 1.3rem;
+    font-family:var(--font-montserrat);
+    margin-bottom:0.7rem;
+}
+
+.Pepper-Mill p {
+    color:var(  --color-fourteen);
+    text-decoration:none;
+    font-size:0.9rem;
+    font-family:var(--font-inter);
+    margin-bottom:0.7rem;
+}
+
+.Soap-Dispenser p {
+    color:var(  --color-fourteen);
+    text-decoration:none;
+    font-size:0.9rem;
+    font-family:var(--font-inter);
+    margin-bottom:0.7rem;
+}
+
+.button-lunch button.btn-loou {
+    padding:16px 30px;
+    border:none;
+    font-size:1rem;
+    background-color:var(--color-two);
+    font-family:var(--font-inter);
+    font-weight:600;
+    color:var(--color-four);
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.button-lunch {
+    margin-top:0.8rem;
+}
+
+.button-lunch button.btn-loou:hover {
+     background-color:var(--color-five);
+}
+
+
+.title-buy h2 {
+     color:var(--color-four);
+    font-size: 1.3rem;
+    font-family:var(--font-montserrat);
+    margin-bottom:0.7rem;
+}
+
+.imagem-pix {
+    margin-top:0.9rem;
+}
+
+.block-different p {
+    color:var(--color-fourteen);
+    margin-top:1.3rem;
+    font-size:0.8rem;
+    font-family:var(--font-inter);
+}
+
+.border-bottom {
+    width:1120px;
+    height:1px;
+    background-color:var(--color-twenty);
+    margin:25px auto;
+}
+
+.term-full {
+    width: 100%;
+    padding:20px 2%;
+    text-align: center;
+    background-color:var(--color-sixteen);
+}
+
+.term-full p {
+    color:var(--color-fourteen);
+    font-size:0.8rem;
+    font-family:var(--font-inter);
 }

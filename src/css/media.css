@@ -1,0 +1,21 @@
+@media screen and (max-width:1366px) {
+main.banner-desk {
+    height:100vh;
+    
+}
+}
+
+@media screen and (max-width:907px) {
+nav.nav-desktop  {
+  display:none;
+}
+
+.button-header  {
+    display:none;
+}
+
+nav.menu-mobile {
+    display:block;
+}
+
+}
